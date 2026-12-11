@@ -1,15 +1,18 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
 <section id="proyectos" class="proyectos">
   <h2 class="title">Proyectos</h2>
   <article class="proyecto-article">
     <button class="proyecto-1" commandfor="dialog-1" command="show-modal">
-      <img class="proyecto-img" src="./public/finan-pagina.png" alt="Finan">
+      <img class="proyecto-img" src={`${base}/finan-pagina.png`} alt="Finan">
       <div class="proyecto-text">
         <h3>Finan</h3>
         <p>App de finanzas personales,te permite anotar gastos/ingresos,
           presupuestos,administrar diferentes cuentas</p>
         </div>
         <a class="btn-1" href="https://github.com/GastonMagarinos/Finan" target="_blank">
-          <img class="btn-proyectos" src="./public/GitHub Logo - White - zonalogo.com.png" alt="github">
+          <img class="btn-proyectos" src={`${base}/GitHub Logo - White - zonalogo.com.png`} alt="github">
         </a>
     </button>
     <dialog id="dialog-1" closedby="any">
