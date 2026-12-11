@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --light-mode-color: #fefefe;
+  --light-title-color: #e03616;
+  --light-secondary-title-color: #949eb3;
+  --dark-mode-color: #04080f;
+  --dark-title-color: #ebcf33;
+  --font-family: 'Arial', sans-serif;
+  --font-text-size: 16px;
+  --font-title-size: 34px;
+  --font-secondary-title-size: 24px;
+  --line-height: 1.5;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: var(--font-text-size);
+  line-height: var(--line-height);
+  background-color: var(--light-mode-color);
+  padding: 20px 20px;
+}
+dialog {
+  margin: auto;
+  padding: auto;
+  height: 70vh;
+  width: 80vw;
+  border: none;
+  border-radius: 20px;
+  scrollbar-width: none;
+  position: relative;
+}
+
+dialog::backdrop {
+  opacity: 1;
+  backdrop-filter: blur(8px);
+}
+iframe {
+  width: 100%;
+  height: 100%;
+}
+.title {
+  font-size: var(--font-title-size);
+  color: var(--light-title-color);
+}
+.secondary-title {
+  font-size: var(--font-secondary-title-size);
+  color: var(--light-secondary-title-color);
+}
+.main {
+  border-radius: 20px;
+  background-color: var(--light-mode-color);
+  box-shadow: 0px 0px 10px 0px var(--light-secondary-title-color);
+  padding: 20px;
+}
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  padding: 5px 20px;
+  background-color: var(--light-mode-color);
+  border-bottom: 1px solid var(--light-secondary-title-color);
+  border-bottom-right-radius: 20px;
+}
+.header h1 {
+  font-size: var(--font-secondary-title-size);
+}
+.nav {
+  display: flex;
+  gap: 20px;
+  text-decoration: none;
+}
+.nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+.sobre-mi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 0;
+}
+.sobre-mi .profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 20%;
+  margin-bottom: 20px;
+}
+.proyectos {
+  display: grid;
+  gap: 20px;
+}
+.proyecto-1 {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  white-space: normal;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px 0px var(--light-secondary-title-color);
+  background-color: var(--light-title-color);
+  color: var(--light-mode-color);
+}
+
+.proyecto-article .proyecto-img {
+  height: 200px;
+  width: 300px;
+  padding: 10px;
+  border-radius: 20px;
+}
+.proyecto-article div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 300px; /* el ancho angosto que querés */
+  min-width: 0; /* deja que flex lo achique */
+  flex: 0 0 300px; /* ancho fijo, no crece */
+  margin: 30px 10px;
+}
+
+.proyecto-article p {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+.tecnologias {
+  margin: 40px 0;
+}
+.tecnologias-article {
+  padding: 0 20px;
+}
+.tecnologias span {
+  display: inline-block;
+  margin: 5px 10px;
+  padding: 5px 10px;
+  background-color: var(--light-title-color);
+  color: var(--light-mode-color);
+  border-radius: 20px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  padding: 30px 0 5px 0;
+}
+.btn-1 {
+  background-color: black;
+  border: none;
+  height: 38px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+.btn-1 img {
+  padding: 5px 13px;
+  width: 110px;
+  height: 35px;
+}
+.btn-2 {
+  height: 38px;
+  margin-top: 10px;
+  background-color: #0073b1;
+  border: none;
+  border-radius: 20px;
+}
+.btn-2 img {
+  padding: 3px 13px;
+  width: 100px;
+  height: 35px;
+}
+@media (max-width: 768px) {
+  .sobre-mi {
+    flex-direction: column;
+  }
+  .proyecto-1 {
+    flex-direction: column;
+    align-items: center;
+  }
+  .proyecto-article .proyecto-text {
+    flex: 0 0 auto;
+    width: 100%;
+    margin: 20px 0;
+    align-items: center;
+  }
+  .proyecto-article .proyecto-text p {
+    align-self: center;
+  }
+  .proyecto-article img {
+    width: 100%;
+    height: auto;
+  }
+}
